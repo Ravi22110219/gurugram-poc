@@ -225,7 +225,7 @@ export default function FloodModelingTab() {
     if (visibleLayers.Boundary && boundary && !boundaryPolygonRef.current) {
       boundaryPolygonRef.current = new window.google.maps.Polygon({
         paths: boundary,
-        strokeColor: "#3b82f6",
+        strokeColor: "#0e141c",
         strokeWeight: 2,
         fillOpacity: 0,
         zIndex: 2,
@@ -272,7 +272,7 @@ export default function FloodModelingTab() {
         (path) =>
           new window.google.maps.Polygon({
             path: path,
-            strokeColor: "#8b5cf6",
+            strokeColor: "#0e141c",
             strokeWeight: 1,
             fillOpacity: 0,
             zIndex: 2,
